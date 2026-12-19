@@ -1,9 +1,12 @@
 <?php
 
 use MediaWiki\Config\Config;
-use MediaWiki\Hook\OutputPageBodyAttributesHook;
+use MediaWiki\Context\RequestContext;
+use MediaWiki\Output\Hook\OutputPageBodyAttributesHook;
+use MediaWiki\Output\OutputPage;
 use MediaWiki\Preferences\Hook\GetPreferencesHook;
-use MediaWiki\User\UserOptionsLookup;
+use MediaWiki\User\Options\UserOptionsLookup;
+use MediaWiki\User\User;
 
 class MonacoHooks implements
 	GetPreferencesHook,
