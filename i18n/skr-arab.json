@@ -1,18 +1,35 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
+	"monaco-desc": "سادہ MediaWiki نال ورتݨ کیتے بغیر برانڈ Monaco سکن۔",
+	"dynamic-links": "",
+	"dynamic-links-write-article": "نواں مضمون بݨاؤ",
+	"dynamic-links-add-image": "نویں تصویر اپ لوڈ کرو",
+	"monaco-footer-improve": "$1 راہیں {{SITENAME}} بہتر بݨاوو",
+	"monaco-footer-improve-linktext": "ایں صفحے وچ ترمیم کرݨ",
+	"monaco-footer-lastedit": "$1 نے $2 کوں ترمیم کیتی",
+	"monaco-view-random-page": "بے ترتیب صفحہ ݙیکھو",
+	"monaco-masthead-anonymous-user": "گمنام ورتن آلا",
+	"monaco-tab-addsection": "پیغام چھوڑو",
 	"monaco-theme-prefs-label": "مرکزی خیال:",
 	"monaco-theme-name-beach": "ساحل",
 	"monaco-theme-name-brick": "سِلھ",
 	"monaco-theme-name-carbon": "کاربن",
 	"monaco-theme-name-default": "پہلے کنوں طے تھیا ہویا",
 	"monaco-theme-name-forest": "جنگل",
+	"monaco-theme-name-gaming": "Gaming",
+	"monaco-theme-name-jade": "Jade",
 	"monaco-theme-name-moonlight": "چانݨی",
 	"monaco-theme-name-obsession": "جنون",
+	"monaco-theme-name-ruby": "Ruby",
+	"monaco-theme-name-sapphire": "Sapphire",
 	"monaco-theme-name-sky": "اسمان",
 	"monaco-theme-name-slate": "سلیٹ",
-	"monaco-theme-name-spring": "چشمہ"
+	"monaco-theme-name-smoke": "Smoke",
+	"monaco-theme-name-spring": "چشمہ",
+	"monaco-theme-selection-deactivated": "تھیم چݨݨ غیر فعال ہے۔"
 }
