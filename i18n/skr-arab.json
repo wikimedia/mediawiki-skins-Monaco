@@ -1,9 +1,18 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
+	"monaco-desc": "سادہ MediaWiki نال ورتݨ کیتے بغیر برانڈ Monaco سکن۔",
+	"dynamic-links": "",
+	"dynamic-links-write-article": "نواں مضمون بݨاؤ",
+	"dynamic-links-add-image": "نویں تصویر اپ لوڈ کرو",
+	"monaco-footer-improve": "$1 راہیں {{SITENAME}} بہتر بݨاوو",
+	"monaco-footer-improve-linktext": "ایں صفحے وچ ترمیم کرݨ",
+	"monaco-footer-lastedit": "$1 نے $2 کوں ترمیم کیتی",
+	"monaco-tab-addsection": "پیغام چھوڑو",
 	"monaco-theme-prefs-label": "مرکزی خیال:",
 	"theme-name-monaco-beach": "ساحل",
 	"theme-name-monaco-brick": "سِلھ",
